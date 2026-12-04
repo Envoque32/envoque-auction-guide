@@ -1,0 +1,189 @@
+[
+ {
+  "id": "cover",
+  "title": "Cover",
+  "nav": "Cover",
+  "kind": "cover",
+  "single": true,
+  "pdf": 1,
+  "pages": [
+   1
+  ]
+ },
+ {
+  "id": "contents",
+  "title": "Contents",
+  "nav": "Contents",
+  "kind": "contents",
+  "single": false,
+  "pdf": 2,
+  "pages": [
+   2
+  ]
+ },
+ {
+  "id": "meaning",
+  "title": "The Meaning of Ènvoque",
+  "nav": "The Meaning of Ènvoque",
+  "kind": "intro",
+  "single": false,
+  "pdf": 3,
+  "pages": [
+   3
+  ]
+ },
+ {
+  "id": "welcome",
+  "title": "Welcome to Ènvoque",
+  "nav": "Welcome to Ènvoque",
+  "kind": "intro",
+  "single": false,
+  "pdf": 4,
+  "pages": [
+   4
+  ]
+ },
+ {
+  "id": "journey",
+  "title": "Meet Your Auction Journey",
+  "nav": "Meet Your Auction Journey",
+  "kind": "intro",
+  "single": false,
+  "pdf": 5,
+  "pages": [
+   5
+  ]
+ },
+ {
+  "id": "process",
+  "title": "NSW Auction Process",
+  "nav": "NSW Auction Process",
+  "kind": "content",
+  "single": false,
+  "pdf": 6,
+  "pages": [
+   6
+  ]
+ },
+ {
+  "id": "fundamentals",
+  "title": "Get Ready to Purchase: The Fundamentals",
+  "nav": "Get Ready to Purchase: The Fundamentals",
+  "kind": "content",
+  "single": false,
+  "pdf": 7,
+  "pages": [
+   7
+  ]
+ },
+ {
+  "id": "how-to-buy",
+  "title": "How to Buy at Auction",
+  "nav": "How to Buy at Auction",
+  "kind": "content",
+  "single": false,
+  "pdf": 8,
+  "pages": [
+   8
+  ]
+ },
+ {
+  "id": "tools",
+  "title": "Tools & Tips for Auction Buyers",
+  "nav": "Tools & Tips for Auction Buyers",
+  "kind": "content",
+  "single": false,
+  "pdf": 9,
+  "pages": [
+   9
+  ]
+ },
+ {
+  "id": "myths",
+  "title": "Buyer Myth Busters",
+  "nav": "Buyer Myth Busters",
+  "kind": "content",
+  "single": false,
+  "pdf": 10,
+  "pages": [
+   10
+  ]
+ },
+ {
+  "id": "power-moves",
+  "title": "Buyer Power Moves",
+  "nav": "Buyer Power Moves",
+  "kind": "content",
+  "single": false,
+  "pdf": 11,
+  "pages": [
+   11
+  ]
+ },
+ {
+  "id": "types",
+  "title": "Types of Auctions",
+  "nav": "Types of Auctions",
+  "kind": "content",
+  "single": false,
+  "pdf": 12,
+  "pages": [
+   12
+  ]
+ },
+ {
+  "id": "after-hammer",
+  "title": "After the Hammer Falls",
+  "nav": "After the Hammer Falls",
+  "kind": "content",
+  "single": false,
+  "pdf": 13,
+  "pages": [
+   13
+  ]
+ },
+ {
+  "id": "survival",
+  "title": "Emotional Survival Tips",
+  "nav": "Emotional Survival Tips",
+  "kind": "content",
+  "single": false,
+  "pdf": 14,
+  "pages": [
+   14
+  ]
+ },
+ {
+  "id": "jargon",
+  "title": "Jargon & Lingo",
+  "nav": "Jargon & Lingo",
+  "kind": "content",
+  "single": false,
+  "pdf": 15,
+  "pages": [
+   15
+  ]
+ },
+ {
+  "id": "jargon-auction",
+  "title": "Jargon & Lingo: Auction Specific",
+  "nav": "Jargon & Lingo: Auction Specific",
+  "kind": "content",
+  "single": false,
+  "pdf": 16,
+  "pages": [
+   16
+  ]
+ },
+ {
+  "id": "back",
+  "title": "Back cover",
+  "nav": "Back cover",
+  "kind": "back",
+  "single": true,
+  "pdf": 17,
+  "pages": [
+   17
+  ]
+ }
+]

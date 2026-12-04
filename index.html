@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Auction Guide | Ènvoque</title>
+<meta name="description" content="The complete guide to buying at auction in NSW. The Ènvoque Auction Guide as an interactive experience.">
+<meta name="theme-color" content="#E64783">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/book.css">
+</head>
+<body>
+<div class="loader" role="status" aria-label="Loading"><div class="mark">ÈNVOQUE</div><div class="bar"></div></div>
+
+<header class="topbar">
+  <a class="brand" href="./" aria-label="Ènvoque"><span>ÈNVOQUE</span></a>
+  <div class="tools">
+    <button class="btn contents" aria-label="Open contents">Contents</button>
+    <button class="btn full" aria-label="Toggle full screen">Full screen</button>
+  </div>
+</header>
+
+<main class="viewport"><div class="book" aria-live="polite"></div></main>
+
+<footer class="dock">
+  <button class="btn arrow prev" aria-label="Previous spread"><svg viewBox="0 0 16 16"><path d="M10 2 4 8l6 6"/></svg></button>
+  <div class="dots" role="tablist"></div>
+  <span class="folio"></span>
+  <button class="btn arrow next" aria-label="Next spread"><svg viewBox="0 0 16 16"><path d="m6 2 6 6-6 6"/></svg></button>
+</footer>
+
+<aside class="drawer" aria-hidden="true">
+  <div class="scrim"></div>
+  <nav aria-label="Contents"><h2>CONTENTS</h2><ol></ol></nav>
+</aside>
+<div class="tip" role="tooltip"></div>
+
+<script src="js/engine.js"></script>
+<script src="js/interactions.js"></script>
+</body>
+</html>

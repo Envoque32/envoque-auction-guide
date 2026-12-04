@@ -1,0 +1,114 @@
+{
+ "residential": {
+  "light": {
+   "hex": "#EFD5E2",
+   "name": "Fairyfloss"
+  },
+  "mid": {
+   "hex": "#F5A7C9",
+   "name": "Bubblegum"
+  },
+  "primary": {
+   "hex": "#E64783",
+   "name": "Deep Pink"
+  }
+ },
+ "commercial": {
+  "light": {
+   "hex": "#F4DCD8",
+   "name": "Peach"
+  },
+  "mid": {
+   "hex": "#F47A56",
+   "name": "Terracotta"
+  },
+  "primary": {
+   "hex": "#C0615D",
+   "name": "Burnt Orange"
+  }
+ },
+ "pm": {
+  "light": {
+   "hex": "#DDEEE3",
+   "name": "Mint"
+  },
+  "mid": {
+   "hex": "#00AF87",
+   "name": "Emerald"
+  },
+  "primary": {
+   "hex": "#006A5B",
+   "name": "Ivy Green"
+  }
+ },
+ "lifestyle": {
+  "light": {
+   "hex": "#DDF1F0",
+   "name": "Ice Teal"
+  },
+  "mid": {
+   "hex": "#78CDCD",
+   "name": "Teal"
+  },
+  "primary": {
+   "hex": "#003B49",
+   "name": "Deep Teal"
+  }
+ },
+ "holiday": {
+  "light": {
+   "hex": "#F2E8DA",
+   "name": "Cream"
+  },
+  "mid": {
+   "hex": "#F9E07D",
+   "name": "Sunshine"
+  },
+  "primary": {
+   "hex": "#B68150",
+   "name": "Gold"
+  }
+ },
+ "development": {
+  "light": {
+   "hex": "#DAF1FD",
+   "name": "Sky"
+  },
+  "mid": {
+   "hex": "#6BA8DB",
+   "name": "Steel Blue"
+  },
+  "primary": {
+   "hex": "#184172",
+   "name": "Navy"
+  }
+ },
+ "rural": {
+  "light": {
+   "hex": "#F6DAE0",
+   "name": "Blush"
+  },
+  "mid": {
+   "hex": "#CD3263",
+   "name": "Raspberry"
+  },
+  "primary": {
+   "hex": "#6F1C45",
+   "name": "Deep Plum"
+  }
+ },
+ "wealth": {
+  "light": {
+   "hex": "#DDD6EA",
+   "name": "Lavender"
+  },
+  "mid": {
+   "hex": "#977CB9",
+   "name": "Amethyst"
+  },
+  "primary": {
+   "hex": "#2E1A45",
+   "name": "Deep Purple"
+  }
+ }
+}

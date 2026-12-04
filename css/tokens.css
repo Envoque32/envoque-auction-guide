@@ -1,0 +1,65 @@
+/* ==========================================================
+   ÈNVOQUE BROCHURE FRAMEWORK : DESIGN TOKENS
+   Source of truth: The Little Brand Book (type + colour measured
+   directly from the PDF) and /brand_tokens/envoque.tokens.json
+   (division ramps). Never hand-type a brand hex elsewhere.
+   ========================================================== */
+
+/* ---- Fonts (web licences confirmed by Troy 30 Nov 2026: woff2 only, no raw OTF/TTF in the repo) ---- */
+@font-face{font-family:"Panchang";src:url("../assets/fonts/Panchang-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Ivy Presto Headline";src:url("../assets/fonts/IvyPresto-Headline-Light.woff2") format("woff2");font-weight:100 400;font-style:normal;font-display:swap}
+@font-face{font-family:"Ivy Presto Headline";src:url("../assets/fonts/IvyPresto-Headline-ThinItalic.woff2") format("woff2");font-weight:100 400;font-style:italic;font-display:swap}
+@font-face{font-family:"Proxima Nova Wide";src:url("../assets/fonts/ProximaNovaWide-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Proxima Nova Wide";src:url("../assets/fonts/ProximaNovaWide-Semibold.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Proxima Nova Wide";src:url("../assets/fonts/ProximaNovaWide-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  /* ---- Book colours (measured from the PDF) ---- */
+  --charcoal:#3A3E47;        /* body text, charcoal panels (p3, p19) */
+  --charcoal-deep:#272D36;   /* elite panel */
+  --ink-night:#0F1820;       /* elite background */
+  --white:#FFFFFF;
+  --plum:#6F1D46;            /* Rural plum / meaning cards / heartbeat panel */
+  --bubblegum:#F5A8C9;       /* Residential accent, numerals */
+  --terracotta:#F47A56;      /* Commercial accent, manifesto pull quote */
+  --emerald:#00AF86;         /* PM accent */
+  --sky:#6BA8DB;             /* Development / Tribe accent */
+  --sand-gold:#B68150;       /* Holiday accent */
+  --butter:#F8DF7C;          /* Contents page numerals */
+  --deep-teal:#003A48;
+  --deep-navy:#164072;
+  --deep-purple:#2D1A46;
+
+  /* ---- Type families (book roles) ---- */
+  --f-display:"Panchang","Arial Black",system-ui,sans-serif;                 /* Panchang Bold: titles + run-in heads */
+  --f-editorial:"Ivy Presto Headline","Cormorant Garamond","Times New Roman",serif; /* IvyPresto Thin / Thin Italic */
+  --f-body:"Proxima Nova Wide","Montserrat","Helvetica Neue",Arial,sans-serif;     /* Proxima Nova Wide Regular body */
+
+  /* ---- Page geometry: set at boot from data/<slug>.meta.json (Tenant Handbook: A4 portrait pages, 595.28 x 841.89 pt per page) ---- */
+  --page-w:637.28;
+  --page-h:883.89;
+  --spread-ratio:calc(1274.56 / 883.89);
+  --single-ratio:calc(637.28 / 883.89);
+  /* 1 book point == var(--pt). --pt is set by JS from the rendered spread width, so every
+     measured size (8.8pt body, 27.8pt title, etc.) scales with the spread exactly. */
+  --pt:1px;
+
+  /* ---- Book type scale (pt, measured) ---- */
+  --t-folio:4.9;
+  --t-body:8.8;
+  --t-small:7.3;
+  --t-runin:8.5;          /* Panchang Bold run-in subheads */
+  --t-pillar:14;
+  --t-title-sm:24.4;
+  --t-title:27.8;
+  --t-title-lg:37;
+  --t-display:66;
+  --t-pull:32;
+  --t-quote:48.8;
+  --t-hero-ital:106;
+
+  --ease-out:cubic-bezier(.16,1,.3,1);
+  --ease-io:cubic-bezier(.65,0,.35,1);
+}
+
+/* Division ramps are injected from data/divisions.json as --d-{name}-{light|mid|primary} by tokens.js */
